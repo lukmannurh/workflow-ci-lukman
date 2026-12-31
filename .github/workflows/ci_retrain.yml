@@ -40,7 +40,7 @@ jobs:
           mlflow models build-docker -m "models:/credit-scoring-model/latest" -n "lukmanhakim404/credit_scoring_model:latest" --env-manager local
 
       - name: Log in to Docker Hub
-        uses: docker/login-action@v3
+        uses: docker/login-action@v4
         with:
           username: ${{ secrets.DOCKERHUB_USERNAME }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
